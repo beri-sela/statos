@@ -205,7 +205,7 @@ input.full { width: 100%; }
 .mark-group input:not([type]) { flex: 1 1 140px; min-width: 0; }
 
 /* ---------- wizard ---------- */
-.wizard-backdrop { position: fixed; inset: 0; background: rgba(20, 24, 33, .45); display: flex; align-items: flex-start; justify-content: center; padding: 6vh 16px; z-index: 20; overflow: auto; }
+.wizard-backdrop { position: fixed; inset: 0; background: rgba(20, 24, 33, .45); display: flex; align-items: flex-start; justify-content: center; padding: 6vh 16px; z-index: 40; overflow: auto; }
 .wizard { background: var(--panel); border-radius: 12px; width: min(620px, 100%); padding: 16px 20px 18px; box-shadow: 0 20px 60px rgba(0, 0, 0, .25); }
 .wizard-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .wizard-head h2 { margin: 0; font-size: 19px; }
